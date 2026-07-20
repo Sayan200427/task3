@@ -1,0 +1,4 @@
+node_modules/
+coffee.db
+npm-debug.log*
+.DS_Store
